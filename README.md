@@ -111,10 +111,10 @@
   <tr>
     <td width="100%" valign="top">
       <b>Practical System Design Lab</b> <sub>• <i>Backend Architecture, Performance Optimization & Cloud Deployment</i></sub><br/>
-      <a href="https://github.com/yashksaini"><code>github.com/yashksaini ↗</code></a><br/>
+      <a href="https://github.com/yashksaini/practical-system-design-lab"><code>github.com/yashksaini/practical-system-design-lab ↗</code></a><br/>
       <sub><i>Built a URL Shortener on AWS EC2 with PM2, NGINX, JWT auth, validation, rate limiting, and structured logging; an AI Resume Analyzer pipeline using Multer, Cloudinary, PDF extraction, and Gemini API; a Movie Recommendation System with Redis TTL caching, hit/miss logic, and fallbacks; and an Event Ticket Booking service using BullMQ and Redis workers with retries and exponential backoff.</i></sub><br/><br/>
       <b>Buzz Talk</b> <sub>• <i>UI/UX, MERN Stack</i></sub><br/>
-      <a href="https://github.com/yashksaini"><code>github.com/yashksaini ↗</code></a><br/>
+      <a href="https://github.com/yashksaini/buzz-talk"><code>github.com/yashksaini/buzz-talk ↗</code></a><br/>
       <sub><i>Full-stack social networking app delivering 8+ core capabilities across user profiles, public and private posts, comments, likes, friendships, notifications, and real-time messaging with responsive UI/UX.</i></sub><br/><br/>
       <b>Student Tracker</b> <sub>• <i>Classroom Management Web App</i></sub><br/>
       <a href="https://student-tracker.pages.dev"><code>student-tracker.pages.dev ↗</code></a><br/>
