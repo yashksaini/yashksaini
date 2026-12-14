@@ -95,7 +95,7 @@ Built a URL Shortener on AWS EC2 with PM2, NGINX, JWT auth, validation, rate lim
 Full-stack social networking app delivering 8+ core capabilities across user profiles, public and private posts, comments, likes, friendships, notifications, and real-time messaging with responsive UI/UX.
 
 **Student Tracker** • *Classroom Management Web App*  
-[`student-tracker.pages.dev ↗`](https://student-tracker.pages.dev)  
+[`student-tracker.pages.dev ↗`](https://student-tracker.pages.dev/app)  
 Offline-first classroom management app structured around 12 interconnected database tables for students, academics, classes, attendance, tests, assignments, lessons, and comments, with analytics, missed-lesson tracking, Google Drive backup/restore, and 1.3K visits in 30 days.
 
 ---
